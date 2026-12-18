@@ -1,0 +1,42 @@
+{
+  "token": "",
+  "owner": 0,
+  "viewers": [],
+  "groq_model": "openai/gpt-oss-20b",
+  "servers": [
+    {
+      "id": "main",
+      "name": "main / nyx",
+      "short": "main",
+      "tagline": "Москва · основной",
+      "transport": "local",
+      "pm2": "pm2",
+      "services": [],
+      "endpoints": [],
+      "ping_hosts": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "edge / lux",
+      "short": "edge",
+      "tagline": "Питер · бэкап",
+      "transport": "ssh",
+      "host": "203.0.113.10",
+      "user": "root",
+      "port": 22,
+      "key": "~/.ssh/id_ed25519",
+      "pm2": "pm2",
+      "services": [],
+      "restart_systemd": [],
+      "endpoints": [],
+      "ping_hosts": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ],
+      "thresholds": {}
+    }
+  ]
+}

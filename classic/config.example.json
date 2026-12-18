@@ -1,0 +1,15 @@
+{
+  "token": "",
+  "owner": 0,
+  "viewers": [],
+  "viewer_projects": {},
+  "pm2": "pm2",
+  "groq_model": "openai/gpt-oss-20b",
+  "restart_systemd": [],
+  "ping_hosts": [
+    "1.1.1.1",
+    "8.8.8.8"
+  ],
+  "services": [],
+  "endpoints": []
+}

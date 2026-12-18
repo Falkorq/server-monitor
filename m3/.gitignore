@@ -1,0 +1,9 @@
+.vendor/
+data/
+config.json
+preview*.png
+!preview-overview.png
+!preview-detail.png
+!preview-peaks.png
+__pycache__/
+*.pyc
